@@ -1,0 +1,8 @@
+{
+  "name": "CBEC 视觉工作室 (CBEC Vision Studio)",
+  "description": "2026 贺岁版一站式 AI 影视创作工作站，融合剧本分析、智能分镜、角色一致性与视觉风格锁定。专为专业导演与创作者设计的数字化制片工具。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
